@@ -260,6 +260,18 @@ E também presentes no relatório teórico
 
 ---
 
+## Link GitHub
+
+https://github.com/alves-jean/IoT_BigData_IA.git
+
+---
+
+## Link YouTube
+
+https://youtu.be/zMwTM63Wtgk
+
+---
+
 ## Conclusão
 
 Este projeto demonstra, na prática, a construção de um pipeline de dados moderno aplicado à IoT, integrando coleta, processamento, armazenamento e visualização.
